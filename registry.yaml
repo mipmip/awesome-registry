@@ -1,0 +1,15 @@
+version: 1
+refresh_interval: 24h
+
+lists:
+  - repo: gh:mipmip/awesome-ash-framework
+    name: Awesome Ash Framework
+  - repo: gh:mipmip/awesome-inkscape
+    name: Awesome Inkscape
+  - repo: gh:mipmip/awesome-isometric
+    name: Awesome Isometric
+  - repo: gh:mipmip/awesome-pimsnel
+    name: Pim's Personal Awesome List
+
+discovery: []
+exclude: []
